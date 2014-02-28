@@ -1,1 +1,3 @@
-Welcome to the pshazz wiki!
+Help pages:
+
+[Prompt variables](prompt_variables)
