@@ -1,4 +1,4 @@
-Prompt variables are set either by pshazz itself, or by a plugin. So plugin variables are only available when that plugin is enabled in the current pshazz theme. Plugin 
+Prompt variables are set either by pshazz itself, or by a plugin. So plugin variables are only available when that plugin is enabled in the current pshazz theme. 
 
 ### Pshazz variables
 
