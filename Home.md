@@ -1,2 +1,2 @@
-[Commands](Commands)
-[Prompt variables](Prompt-variables)
+* [Commands](Commands)
+* [Prompt variables](Prompt-variables)
