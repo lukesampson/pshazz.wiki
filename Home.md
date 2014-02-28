@@ -1,3 +1,2 @@
-Customising the prompt:
-
+[Commands](Commands)
 [Prompt variables](Prompt-variables)
