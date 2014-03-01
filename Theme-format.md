@@ -34,11 +34,32 @@ This line just says that we want to enable the git, ssh and z plugins. See the [
 
 ### Special plugin variables
 
+##### Aliases
+
+Example:
+
+```json
+"aliases": {
+    "rm": [ "help", "man", "info" ],
+    "add": {
+        "help($name)": "get-help $name -detailed | less"
+        "man": "help",
+    }
+}
+```
+
+The aliases plugin adds some sensible aliases and removes some questionable ones. Check the top of the [aliases plugin](https://github.com/lukesampson/pshazz/blob/master/plugins/aliases.ps1) to see what's added or removed.
+
+You can also add or remove your own aliases. In the example above, I've removed the "help", "man", and "info" aliases. I've also added to aliases:
+
+* `man` is a simple alias to help
+* `help` is a function alias that takes a `$name` parameter, passes it to `get-help` with the `-detailed` flag, and then pipes the output through `less`.
+
 ##### Git
 
 ```json
 "git": {
-	"prompt_dirty": "*"
+    "prompt_dirty": "*"
 }
 ```
 
