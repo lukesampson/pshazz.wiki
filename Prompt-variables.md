@@ -7,6 +7,8 @@ Prompt variables are set either by pshazz itself, or by a plugin. So plugin vari
 * `$user`: the username of the current user
 * `$hostname`: the name of the host/computer
 
+**Need more variables?** Create an issue to let me know.
+
 ### Plugin variables
 Plugin variables are prefixed with the name of the plugin.
 
