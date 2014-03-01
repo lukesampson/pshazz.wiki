@@ -57,3 +57,15 @@ If you want to know the path to the theme that will be used when you type `pshaz
 pshazz which mytheme
 pshazz which default
 ```
+
+### Downloading themes
+If you come up with a cool theme, I hope you'll consider submitting a pull request so that I can include it a default theme with Pshazz.
+
+However, if you don't feel like including your theme in Pshazz, you can also put it on the web (e.g. in a Github Gist) and download it onto other computers.
+
+This example uses the 'msys' theme which is already included with Pshazz, just to show you how this works:
+
+```powershell
+pshazz get https://raw.github.com/lukesampson/pshazz/master/themes/msys.json
+pshazz use msys
+```
