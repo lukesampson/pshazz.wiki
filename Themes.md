@@ -25,7 +25,7 @@ pshazz config editor notepad
 
 ... replacing "notepad" with whatever command you use to start your favourite editor. (*Note: the editor program needs to be in your path for pshazz to find it).
 
-At this point you might like to take a look at the [Theme format](../Theme-format) page to see what sort of things you can do.
+At this point you might like to take a look at the [Theme format](Theme-format) page to see what sort of things you can do.
 
 When you're happy with your changes, you can try out your theme:
 
