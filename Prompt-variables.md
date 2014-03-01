@@ -1,6 +1,6 @@
 Prompt variables are set either by pshazz itself, or by a plugin. So plugin variables are only available when that plugin is enabled in the current pshazz theme. 
 
-**Need more variables?** Create a GitHub issue to let me know.
+**Need more variables?** [Create a GitHub issue](https://github.com/lukesampson/pshazz/issues/new) to let me know.
 
 ### Pshazz variables
 
