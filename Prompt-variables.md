@@ -1,13 +1,13 @@
 Prompt variables are set either by pshazz itself, or by a plugin. So plugin variables are only available when that plugin is enabled in the current pshazz theme. 
 
+**Need more variables?** Create an issue to let me know.
+
 ### Pshazz variables
 
 * `$dir`: the name of the current working directory (without the base path)
 * `$path`: the full path of the current working directory, with the home directory displayed as ~
 * `$user`: the username of the current user
 * `$hostname`: the name of the host/computer
-
-**Need more variables?** Create an issue to let me know.
 
 ### Plugin variables
 Plugin variables are prefixed with the name of the plugin.
