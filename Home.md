@@ -1,3 +1,4 @@
 * [Commands](Commands)
-* [Learn about themes, including how to create a custom theme](Themes)
+* [Themes](Themes)
+    * [Theme file format](Theme-format)
 * [Prompt variables](Prompt-variables)
