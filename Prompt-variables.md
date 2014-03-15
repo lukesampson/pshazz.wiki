@@ -19,3 +19,12 @@ These are only displayed when the working directory is inside a git repo.
 * `$git_dirty`: displays an indicator if the git working tree has modifications. You can specify the indicator string displayed by setting a `git.prompt_dirty` string inside the theme file.
 * `$git_lbracket`: the left bracket around git info, e.g '['
 * `$git_rbracket`: the right bracket around git info, e.g ']'
+
+##### Mercurial plugin variables
+These are only displayed when the working directory is inside a Mercurial repo.
+
+* `$hg_branch`: the name of the current Mercurial branch
+* `$hg_dirty`: displays an indicator if the working tree has modifications. You can specify the indicator string displayed by setting a `hg.prompt_dirty` string inside the theme file.
+* `$hg_lbracket`: the left bracket around Mercurial info, e.g '['
+* `$hg_rbracket`: the right bracket around Mercurial info, e.g ']'
+* `$hg_bookmark`: displays "at [bookmark]" if there is a bookmark
