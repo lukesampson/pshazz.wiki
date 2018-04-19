@@ -28,3 +28,10 @@ These are only displayed when the working directory is inside a Mercurial repo.
 * `$hg_lbracket`: the left bracket around Mercurial info, e.g '['
 * `$hg_rbracket`: the right bracket around Mercurial info, e.g ']'
 * `$hg_bookmark`: displays "at [bookmark]" if there is a bookmark
+
+##### [Virtualenv](https://virtualenv.pypa.io/) plugin variables
+These are only displayed when the working directory has activated the virtualenv.
+
+* `$virtualenv_lbracket`: the left bracket around Virtualenv info, e.g '['
+* `$virtualenv_rbracket`: the right bracket around Virtualenv info, e.g ']'
+* `$virtualenv`: the Virtualenv name that currently activated
