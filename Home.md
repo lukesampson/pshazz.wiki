@@ -1,4 +1,5 @@
 * [Commands](Commands)
 * [Themes](Themes)
+    * [Screenshots](Theme-Screenshots)
     * [Theme file format](Theme-format)
 * [Prompt variables](Prompt-variables)
