@@ -17,7 +17,7 @@ pshazz new mytheme
 
 Of course, you can call your theme whatever you like, but we'll use "mytheme" for this example.
 
-This command creates a new theme in your `~/pshazz` directory, based on the default Pshazz theme. Then it opens the theme in a text editor. If you don't like the editor that Pshazz auto-detects, you can change the editor by typing, for example:
+This command creates a new theme in your `~/.config/pshazz/themes` directory, based on the default Pshazz theme. Then it opens the theme in a text editor. If you don't like the editor that Pshazz auto-detects, you can change the editor by typing, for example:
 
 ```powershell
 pshazz config editor notepad
