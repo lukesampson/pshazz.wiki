@@ -65,3 +65,34 @@ You can also add or remove your own aliases. In the example above, I've removed 
 
 * *prompt_dirty*: a character or string to display when there are uncommitted changes in the working tree. This will be substituted in where the `$git_dirty` variable is used in the prompt output text.
 
+##### dircolors
+
+Example:
+
+```json
+"dircolors": {
+   "dirs": [
+       [".*", "cyan", ""]
+   ],
+   "files": [
+       ["(?ix).(7z|zip|tar|gz|rar|xz|bz2|bzip2)$",
+           "darkcyan",   ""],
+       ["(?ix).(exe|bat|cmd|py|pl|ps1|psm1|vbs|rb|reg|sh|zsh|bin)$",
+           "darkgreen",  ""],
+       ["(?ix).(doc|docx|ppt|pptx|xls|xlsx|mdb|mdf|ldf|odt|odf|odg|odm|ods|otg|otp|ott|oxt)$",
+           "magenta",    ""],
+       ["(?ix).(txt|cfg|conf|config|yml|ini|csv|log|json|odb)$",
+           "darkyellow", ""],
+       ["(?ix).(sln|csproj|sqlproj|proj|targets|ignore)$",
+           "darkred",    ""],
+       [".*",
+           "darkgray",   ""]
+   ]
+}
+```
+
+The dircolors plugin colorizes the output of `Get-ChildItem`, often aliased as `dir` or `ls`. Like the prompt definition, the `"dirs": []` and `"files": []` arrays are nested nested arrays. The inner array contains three items.
+
+```json
+[ "pattern", "background color", "foreground color" ]
+```
