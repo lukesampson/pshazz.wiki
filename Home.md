@@ -3,3 +3,4 @@
     * [Screenshots](Theme-Screenshots)
     * [Theme file format](Theme-format)
 * [Prompt variables](Prompt-variables)
+* [SSH helper workarounds](SSH-helper-workarounds)
